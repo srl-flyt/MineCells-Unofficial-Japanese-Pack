@@ -1,7 +1,11 @@
 {
+  "itemGroup.minecells": [{ "text": "Mine Cells", "color": "#46D4FF" }],
   "itemGroup.minecells.minecells.tab.general": "全般",
   "itemGroup.minecells.minecells.tab.combat": "戦闘",
   "itemGroup.minecells.minecells.tab.spawn_eggs": "スポーンエッグ",
+  "itemGroup.minecells.button.wiki": "Wikiを見る",
+  "itemGroup.minecells.button.discord": "Mim1qのDiscordに参加する",
+  "itemGroup.minecells.button.kofi": "Ko-Fiで支援する",
 
   "item.minecells.cell_holder": "セルホルダー",
   "item.minecells.cell_holder.cell_count": [{"text": "保存されたセル: ","color": "#46D4FF"},{"index": 0}],
